@@ -1,0 +1,157 @@
+/* 
+   General Body Styling
+ */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  background: 
+    linear-gradient(rgba(210, 180, 140, 0.5), rgba(152, 251, 152, 0.5)), 
+    url('agriimg.jpg.png') no-repeat center center fixed;
+
+  background-size: cover;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+/* 
+   Main Heading (h1)
+ */
+h1 {
+  text-align: center;
+  color: #f4f4f4;
+  background-color: #6b4226; 
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/*
+   Highlighted h3 Section
+*/
+h3 {
+  text-align: center;
+  background-color: #d2b48c; 
+  color: #3a2d0b;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 15px 20px;
+  margin: 30px auto;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Paragraph under h3 */
+h3 + p {
+  text-align: center;
+  max-width: 700px;
+  margin: 10px auto 40px auto;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/*
+   Boxes (Crop & Weather)
+ */
+.crop-box, .weather-box {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 500px;
+  margin: 30px auto;
+  box-shadow: 0 4px 8px rgba(0, 100, 0, 0.2);
+}
+
+/* Section Headings */
+.crop-box h2, .weather-box h2 {
+  color: #6b4226;
+  border-bottom: 2px solid #2e8b57;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+/* 
+   Form Elements
+ */
+label {
+  font-weight: bold;
+  color: #333;
+}
+
+select, input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+button {
+  background-color: #2e8b57;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #3cb371;
+}
+
+/* Weather Info */
+#weather-info p {
+  margin: 8px 0;
+}
+
+/* Error Messages */
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* 
+   About & Contact Sections
+ */
+.about-box, .contact-box {
+  background-color: rgba(238, 152, 102, 0.95); 
+  border-left: 5px solid #2e8b57;
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 700px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 100, 0, 0.2);
+}
+
+.about-box h2, .contact-box h4 {
+  color: #4b2906;
+  margin-bottom: 10px;
+}
+
+.about-box p, .contact-box p {
+  color: #333;
+  line-height: 1.6;
+  margin: 5px 0;
+}
+
+  /* Footer*/
+
+.footer {
+  background-color: #9b9494; 
+  color: #000; 
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  border-top: 2px solid #0a0a0a;
+  font-size: 14px;
+}

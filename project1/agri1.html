@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Cultivation farmater in all the weather conditions</title>
+  <link rel="stylesheet" href="agri1.css">
+</head>
+<body>
+  <h1>Crop Cultivation & Adviser With Nowadays Changing Mansoons</h1>
+
+  <!-- Crop Section -->
+  <div class="crop-box">
+    <h2>Select Crop</h2>
+    <label for="crop-select">Choose a crop:</label>
+    <select id="crop-select">
+      <option value="">--Select--</option>
+      <option value="rice">Rice</option>
+      <option value="wheat">Wheat</option>
+      <option value="maize">Maize</option>
+      <option value="tomato">Tomato</option>
+    </select>
+    <div id="crop-info"></div>
+  </div>
+  
+  <!-- Weather Section -->
+  <div class="weather-box">
+    <h2>Weather Now</h2>
+    <label for="city-input">Enter your city:</label>
+    <input type="text" id="city-input" placeholder="e.g. Chennai">
+    <button id="get-weather-btn">Get Weather</button>
+    
+    <div id="weather-info">
+      <p><strong>City:</strong> <span id="city-name"></span></p>
+      <p><strong>Temperature:</strong> <span id="temp"></span> °C</p>
+      <p><strong>Weather:</strong> <span id="weather-desc"></span></p>
+      <p><strong>Humidity:</strong> <span id="humidity"></span> %</p>
+    </div>
+    
+    <div id="weather-error" class="error"></div>
+  </div>
+  <h3>ABOUT our THOUGHT's</h3>
+  <p>We are creating an Enhancing  crop cultivator and advisor in simple leval
+     of Thought process and giving some idea to cultivate the crops in the right time 
+     also giving clarity in all the type of mansoon</p>
+     <div class="contact-box">
+  <h4>Contact Us</h4>
+  <p><strong>Email:</strong> agrifarmater@gmail.com</p>
+  <p><strong>Phone:</strong> +91 9789155394</p>
+  <p><strong>Address:</strong> udumelpet,thumbalapatti,vellamadi Thottam(642154)</p>
+</div>
+
+
+  <script src="agri1.js"></script>
+  <footer class="footer">
+  <p>&copy; 2025 Crop Cultivation & Weather Adviser. All rights reserved.</p>
+</footer>
+</body>
+</html>
